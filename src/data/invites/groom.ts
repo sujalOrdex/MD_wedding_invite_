@@ -157,31 +157,9 @@ export function createGroomWedding(assetBase = './'): WeddingConfig {
       qrLocationNote: 'સ્થળ QR / નકશાની લિંક : [NEEDS CONFIRMATION]',
     },
     family: {
-      eyebrow: 'પરિવાર પરિચય',
-      title: 'સ્નેહીજન અને નિમંત્રક',
-      groups: [
-        {
-          heading: '॥ અંતરિક્ષાશિષ ॥',
-          layout: 'stack',
-          names: [
-            'દેવશંકર ત્રિભોવનદાસ જાની',
-            'હીરાલક્ષ્મી દેવશંકર જાની',
-            'મહેશકુમાર દેવશંકર જાની',
-          ],
-        },
-        {
-          heading: '॥ સ્વાગતોત્સુક ॥',
-          layout: 'two-col',
-          names: [
-            'કલ્પના મહેશકુમાર જાની',
-            'વૃષ્ટિ ફાલ્ગુન જાની',
-            'નેહલ મહેશકુમાર જાની',
-            'વૃષિકા નેહલ જાની',
-            'ધારા નેહલ જાની',
-            'મોહિત નેહલ જાની',
-          ],
-        },
-      ],
+      eyebrow: '',
+      title: '',
+      groups: [],
       nimantrakLabel: 'નિમંત્રક :',
       nimantrak: ['મહેશકુમાર દેવશંકર જાની', 'ફાલ્ગુન મહેશકુમાર જાની'],
       residence:
@@ -194,6 +172,8 @@ export function createGroomWedding(assetBase = './'): WeddingConfig {
     },
     scrollCueLabel: 'આમંત્રણ આગળ વાંચો',
     scrollOpenPrompt: 'કંકોત્રી ખોલવા અહીં સ્પર્શ કરો',
+    musicMuteLabel: 'સંગીત બંધ કરો',
+    musicUnmuteLabel: 'સંગીત ચાલુ કરો',
     calendarHint: 'કૅલેન્ડરમાં ઉમેરવા તારીખ પર સ્પર્શ કરો',
     calendarGoogleSavedHint: 'Google Calendar ખૂલી ગયું છે',
     calendarAppleSavedHint: 'Apple Calendar ખૂલી ગયું છે',

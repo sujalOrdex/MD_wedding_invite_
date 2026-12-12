@@ -114,6 +114,7 @@ export interface WeddingAssets {
   haldiIllustration: string;
   receptionFloralVine: string;
   petals: string[];
+  backgroundMusic?: string;
 }
 
 export interface HeroTextConfig {
@@ -153,6 +154,8 @@ export interface WeddingConfig {
   family: FamilyInfo;
   scrollCueLabel: string;
   scrollOpenPrompt: string;
+  musicMuteLabel: string;
+  musicUnmuteLabel: string;
   calendarHint: string;
   calendarGoogleSavedHint: string;
   calendarAppleSavedHint: string;

@@ -5,6 +5,9 @@ interface VideoIntroProps {
   videoSrc: string;
   posterSrc: string;
   ariaLabel: string;
+  tapPrompt?: string;
+  requireStartTap?: boolean;
+  onUserStart?: () => void;
   onRevealInvitation: () => void;
   onComplete: () => void;
 }
@@ -18,11 +21,15 @@ export function VideoIntro({
   videoSrc,
   posterSrc,
   ariaLabel,
+  tapPrompt = 'કંકોત્રી ખોલવા અહીં સ્પર્શ કરો',
+  requireStartTap = false,
+  onUserStart,
   onRevealInvitation,
   onComplete,
 }: VideoIntroProps) {
   const videoRef = useRef<HTMLVideoElement>(null);
   const exitStartedRef = useRef(false);
+  const [hasStarted, setHasStarted] = useState(!requireStartTap);
   const [isExiting, setIsExiting] = useState(false);
   const [hasPlaybackFailed, setHasPlaybackFailed] = useState(false);
 
@@ -33,6 +40,22 @@ export function VideoIntro({
     exitStartedRef.current = true;
     setIsExiting(true);
   }, []);
+
+  const handleTapToStart = () => {
+    if (hasStarted) return;
+    onUserStart?.();
+    setHasStarted(true);
+    const videoEl = videoRef.current;
+    if (videoEl) {
+      videoEl.currentTime = 0;
+      const playPromise = videoEl.play();
+      if (playPromise && typeof playPromise.catch === 'function') {
+        playPromise.catch(() => {
+          setHasPlaybackFailed(true);
+        });
+      }
+    }
+  };
 
   useEffect(() => {
     if (typeof document === 'undefined') {
@@ -51,6 +74,9 @@ export function VideoIntro({
   }, [isExiting]);
 
   useEffect(() => {
+    if (!hasStarted || requireStartTap) {
+      return;
+    }
     const videoEl = videoRef.current;
     if (!videoEl) {
       return;
@@ -62,11 +88,11 @@ export function VideoIntro({
         setHasPlaybackFailed(true);
       });
     }
-  }, []);
+  }, [hasStarted, requireStartTap]);
 
   // Fallback timers ensure visitors are never trapped if autoplay is blocked or video stalls
   useEffect(() => {
-    if (isExiting) {
+    if (!hasStarted || isExiting) {
       return;
     }
     const timeoutMs = hasPlaybackFailed ? FALLBACK_POSTER_MS : MAX_VIDEO_WAIT_MS;
@@ -74,7 +100,7 @@ export function VideoIntro({
     return () => {
       window.clearTimeout(timerId);
     };
-  }, [hasPlaybackFailed, isExiting, beginExit]);
+  }, [hasStarted, hasPlaybackFailed, isExiting, beginExit]);
 
   useEffect(() => {
     if (!isExiting) {
@@ -110,13 +136,23 @@ export function VideoIntro({
             className="video-intro__media"
             src={videoSrc}
             poster={posterSrc}
-            autoPlay
+            autoPlay={!requireStartTap}
             muted
             playsInline
             preload="auto"
             onEnded={beginExit}
             onError={() => setHasPlaybackFailed(true)}
           />
+        )}
+
+        {requireStartTap && !hasStarted && (
+          <button
+            type="button"
+            className="video-intro__gate"
+            onClick={handleTapToStart}
+          >
+            <span className="video-intro__seal">{tapPrompt}</span>
+          </button>
         )}
       </div>
     </div>

@@ -25,6 +25,7 @@ export function buildSharedAssets(assetBase = './'): WeddingAssets {
       `${base}assets/petals/petal-54.svg`,
       `${base}assets/petals/petal-60.svg`,
     ],
+    backgroundMusic: `${base}assets/audio/wedding-theme.mp3`,
   };
 }
 

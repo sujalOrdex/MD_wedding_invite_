@@ -267,6 +267,8 @@ export function createBrideWedding(assetBase = './'): WeddingConfig {
     },
     scrollCueLabel: 'આમંત્રણ આગળ વાંચો',
     scrollOpenPrompt: 'કંકોત્રી ખોલવા અહીં સ્પર્શ કરો',
+    musicMuteLabel: 'સંગીત બંધ કરો',
+    musicUnmuteLabel: 'સંગીત ચાલુ કરો',
     calendarHint: 'કૅલેન્ડરમાં ઉમેરવા તારીખ પર સ્પર્શ કરો',
     calendarGoogleSavedHint: 'Google Calendar ખૂલી ગયું છે',
     calendarAppleSavedHint: 'Apple Calendar ખૂલી ગયું છે',

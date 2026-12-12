@@ -1,0 +1,58 @@
+.music-toggle {
+  position: fixed;
+  bottom: max(1rem, env(safe-area-inset-bottom));
+  right: max(0.9rem, env(safe-area-inset-right));
+  z-index: 45;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1px solid rgba(130, 12, 59, 0.28);
+  background: rgba(255, 253, 254, 0.88);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: var(--color-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(68, 28, 52, 0.14);
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.music-toggle:hover {
+  background: rgba(255, 253, 254, 0.98);
+  border-color: var(--color-primary);
+  transform: scale(1.04);
+}
+
+.music-toggle:active {
+  transform: scale(0.96);
+}
+
+.music-toggle__icon {
+  width: 18px;
+  height: 18px;
+}
+
+.music-toggle--playing .music-toggle__icon {
+  animation: music-pulse 2.6s ease-in-out infinite;
+}
+
+@keyframes music-pulse {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.09);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .music-toggle--playing .music-toggle__icon {
+    animation: none;
+  }
+}

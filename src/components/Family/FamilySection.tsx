@@ -12,8 +12,9 @@ export function FamilySection() {
   return (
     <SectionScaffold
       id="family"
-      eyebrow={family.eyebrow}
-      title={family.title}
+      eyebrow={family.eyebrow || undefined}
+      title={family.title || undefined}
+      ariaLabel={family.title ? undefined : family.nimantrakLabel}
     >
       <div
         ref={ref}
