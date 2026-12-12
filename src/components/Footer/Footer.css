@@ -1,0 +1,21 @@
+.site-footer {
+  border-top: 1px solid rgba(138, 86, 112, 0.24);
+  padding: 2rem 1.25rem 3rem;
+  text-align: center;
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+}
+
+.site-footer__names {
+  font-family: var(--font-serif);
+  font-size: 1.45rem;
+  font-weight: 600;
+  color: var(--color-primary);
+  margin-bottom: 0.25rem;
+}
+
+.site-footer__meta {
+  font-size: var(--text-xs);
+  letter-spacing: 0;
+  line-height: 1.75;
+}

@@ -1,0 +1,40 @@
+.petal-layer {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-petals);
+  pointer-events: none;
+  overflow: hidden;
+  opacity: 0;
+  transition: opacity 1.1s ease;
+}
+
+.petal-layer--active {
+  opacity: 1;
+}
+
+.petal-item {
+  position: absolute;
+  top: 0;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  opacity: 0;
+  will-change: transform, opacity;
+  animation-name: petal-fall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  animation-play-state: paused;
+}
+
+.petal-layer--active .petal-item {
+  animation-play-state: running;
+}
+
+.petal-item--desktop-only {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .petal-item--desktop-only {
+    display: block;
+  }
+}

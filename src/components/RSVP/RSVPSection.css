@@ -1,0 +1,177 @@
+/* Lavender gallery band & botanical floral card matching WeddingEvents cards */
+.reception-card-shell {
+  margin-top: clamp(1rem, 3.5vw, 1.65rem);
+  margin-inline: calc(clamp(1.25rem, 5vw, 2rem) * -1);
+  padding: clamp(1.25rem, 4vw, 2rem) clamp(1rem, 4vw, 2rem);
+  background: linear-gradient(
+    to bottom,
+    rgba(232, 220, 236, 0.24) 0%,
+    rgba(232, 220, 236, 0.58) 12%,
+    rgba(232, 220, 236, 0.62) 88%,
+    rgba(232, 220, 236, 0.34) 100%
+  );
+}
+
+.reception-card {
+  position: relative;
+  isolation: isolate;
+  width: min(86vw, 460px);
+  margin: 0 auto;
+  padding: clamp(1.4rem, 4vw, 2.15rem) clamp(0.85rem, 2.8vw, 1.45rem);
+  background: #fdfbfe;
+  border: 1px solid rgba(138, 86, 112, 0.24);
+  box-shadow: 0 16px 38px rgba(62, 26, 48, 0.13);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.reception-card__vine {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: right center;
+  mix-blend-mode: multiply;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Text column stays cleanly in the clear left zone away from the right-side rose vine */
+.reception-card__content {
+  position: relative;
+  z-index: 2;
+  width: 62%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.42rem;
+}
+
+.reception-card__intro {
+  font-size: 0.84rem;
+  line-height: 1.72;
+  color: var(--color-text-muted);
+  max-width: 30ch;
+}
+
+.reception-card__couple {
+  font-family: var(--font-serif);
+  font-size: clamp(1.32rem, 4.2vw, 1.7rem);
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.reception-card__divider {
+  width: min(140px, 68%);
+  height: 1px;
+  background: linear-gradient(
+    to right,
+    transparent,
+    rgba(138, 86, 112, 0.52),
+    transparent
+  );
+  margin: 0.28rem 0;
+}
+
+.reception-card__date {
+  font-family: var(--font-serif);
+  font-size: clamp(1.02rem, 3.3vw, 1.24rem);
+  font-weight: 700;
+  color: var(--color-primary-deep);
+}
+
+.reception-card__calendar-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.28rem;
+}
+
+.reception-card__date-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.36rem 0.9rem;
+  border: 1px solid rgba(130, 12, 59, 0.3);
+  border-radius: 6px;
+  background: rgba(248, 244, 249, 0.92);
+  color: var(--color-primary-deep);
+  font-family: var(--font-serif);
+  font-size: clamp(0.98rem, 3.1vw, 1.18rem);
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.reception-card__date-btn:hover {
+  background: var(--color-surface-tinted);
+  border-color: var(--color-primary);
+}
+
+.reception-card__calendar-hint {
+  font-size: 0.72rem;
+  color: var(--color-text-muted);
+}
+
+.reception-card__time {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--color-secondary);
+}
+
+.reception-card__venue-label {
+  margin-top: 0.3rem;
+  font-family: var(--font-serif);
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--color-secondary);
+}
+
+.reception-card__venue {
+  font-family: var(--font-serif);
+  font-size: clamp(1.05rem, 3.3vw, 1.2rem);
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.reception-card__address {
+  font-size: 0.78rem;
+  line-height: 1.68;
+  color: var(--color-text-muted);
+  max-width: 28ch;
+}
+
+.reception-card__hosts {
+  margin-top: 0.35rem;
+  font-size: 0.84rem;
+  color: var(--color-text);
+  line-height: 1.7;
+}
+
+.reception-card__hosts-label {
+  display: block;
+  font-family: var(--font-serif);
+  font-weight: 600;
+  color: var(--color-secondary);
+}
+
+.reception-card__qr-note {
+  margin-top: 0.3rem;
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+}
+
+@media (min-width: 768px) {
+  .reception-card-shell {
+    margin-inline: 0;
+    border-radius: 4px;
+  }
+
+  .reception-card {
+    width: min(100%, 480px);
+  }
+}

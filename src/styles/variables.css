@@ -1,0 +1,52 @@
+:root {
+  /* Palette harmonized with the Purple & White floral intro video and Ganesha artwork */
+  --color-background: #f8f4f9;     /* Soft pearl lavender-white parchment */
+  --color-surface: #fffdfe;        /* Crisp pearlescent white card surface */
+  --color-surface-tinted: #f1e9f3; /* Pale lilac-blush tint */
+  --color-primary: #820c3b;        /* Royal magenta-plum (matches Ganesha #9A003C) */
+  --color-primary-deep: #4a152a;   /* Deep aubergine-plum (matches Shree Ganeshay Namah) */
+  --color-secondary: #8a5670;      /* Dusty antique mauve-plum for eyebrows & accents */
+  --color-secondary-soft: #d8c2d2; /* Soft lavender-lilac border highlight */
+  --color-accent: #c96b90;         /* Rose floral pink from video blossoms */
+  --color-saffron: #c28e54;        /* Softened champagne-bronze accent */
+  --color-vermilion: #ff3131;      /* Sacred sindoor red (from Ganeshay calligraphy) */
+  --color-sage: #6f805a;           /* Botanical olive-sage foliage */
+  --color-text: #341626;           /* Deep plum-charcoal for crisp readability */
+  --color-text-muted: #694b5a;     /* Muted plum-taupe for supporting copy */
+
+  /* Typography (Gujarati Unicode + Latin Serif/Sans pairing) */
+  --font-serif: 'Noto Serif Gujarati', 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Noto Sans Gujarati', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Type scale (fluid mobile-first, tuned for Gujarati glyph clarity) */
+  --text-xs: 0.8125rem;
+  --text-sm: 0.9375rem;
+  --text-base: 1.03125rem;
+  --text-lg: 1.15rem;
+  --text-eyebrow: clamp(0.85rem, 2.4vw, 1rem);
+  --text-display: clamp(2rem, 7vw, 3.35rem);
+  --text-section: clamp(1.5rem, 4.2vw, 2.15rem);
+
+  /* Layout & Spacing */
+  --invitation-max-width: 720px;
+  --section-max-width: 960px;
+  --space-xs: 0.5rem;
+  --space-sm: 0.75rem;
+  --space-md: 1.25rem;
+  --space-lg: 2rem;
+  --space-xl: 3.5rem;
+
+  /* Subtle elevation */
+  --shadow-card: 0 18px 50px rgba(74, 21, 42, 0.08);
+  --border-gold: 1px solid rgba(138, 86, 112, 0.28);
+
+  /* Layering tokens for Hero composition */
+  --z-hero-bg: 1;
+  --z-hero-garland: 2;
+  --z-hero-veil: 3;
+  --z-hero-bells: 4;
+  --z-hero-content: 5;
+  --z-hero-mandap: 5;
+  --z-hero-couple: 6;
+  --z-petals: 10;
+}

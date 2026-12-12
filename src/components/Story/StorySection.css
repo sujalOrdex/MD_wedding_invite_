@@ -1,0 +1,23 @@
+.story-poem {
+  max-width: 46ch;
+  margin: 0.5rem auto 0;
+  padding: clamp(1.4rem, 4vw, 2.25rem) clamp(1.1rem, 4vw, 2rem);
+  border: var(--border-gold);
+  background: rgba(255, 253, 254, 0.78);
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.story-poem__stanza {
+  font-family: var(--font-serif);
+  font-size: clamp(0.98rem, 2.8vw, 1.12rem);
+  line-height: 1.85;
+  color: var(--color-text);
+  display: flex;
+  flex-direction: column;
+}
+
+.story-poem__line {
+  display: block;
+}

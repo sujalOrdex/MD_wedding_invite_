@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generator: visioncortex VTracer 0.6.4 -->
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120">
+<path d="M0 0 C1.26 0.12 2.52 0.25 3.81 0.38 C4.87 0.48 4.87 0.48 5.96 0.59 C8 1 8 1 11 3 C11.88 4.88 11.88 4.88 12 7 C10.56 9.25 10.56 9.25 9 11 C6.19 10.81 6.19 10.81 3 10 C0.26 6.71 -0.36 4.24 0 0 Z " fill="#F7C5D8" transform="translate(31,28)"/>
+<path d="M0 0 C2.97 0.99 5.94 1.98 9 3 C9.33 5.31 9.66 7.62 10 10 C7 12 7 12 4.44 11.81 C2 11 2 11 0 8 C-0.26 5.31 -0.09 2.71 0 0 Z " fill="#F3A8C5" transform="translate(47,102)"/>
+<path d="M0 0 C3.23 0.56 5.07 1.29 7 4 C7.25 6.62 7.25 6.62 7 9 C6 10 6 10 3.56 10.19 C1 10 1 10 -1 8 C-1.33 2.67 -1.33 2.67 0 0 Z " fill="#F3A8C5" transform="translate(33,48)"/>
+<path d="M0 0 C3.81 1.45 5.33 3.3 7 7 C6.69 9.31 6.69 9.31 6 11 C2 11 2 11 0.19 9.44 C-1.47 6.03 -0.77 3.63 0 0 Z " fill="#F3A8C5" transform="translate(95,79)"/>
+</svg>

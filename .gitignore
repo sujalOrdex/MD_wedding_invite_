@@ -1,0 +1,17 @@
+# Dependencies and build outputs
+node_modules/
+dist/
+dist-ssr/
+.vite/
+
+# Local environment and OS files
+*.local
+.env
+.env.*
+.DS_Store
+Thumbs.db
+
+# Raw source archives (served web assets live in public/assets/)
+assets-source/
+assets-optimized/
+*.zip

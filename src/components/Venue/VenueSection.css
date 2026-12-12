@@ -1,0 +1,44 @@
+.venues-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  margin-top: 1.25rem;
+  max-width: 520px;
+  margin-inline: auto;
+}
+
+.venue-block {
+  padding: 1.35rem 1.25rem;
+  border: var(--border-gold);
+  background: rgba(255, 253, 254, 0.78);
+}
+
+.venue-block__label {
+  font-family: var(--font-serif);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--color-secondary);
+  margin-bottom: 0.35rem;
+}
+
+.venue-block__name {
+  font-family: var(--font-serif);
+  font-size: clamp(1.25rem, 3.4vw, 1.5rem);
+  font-weight: 700;
+  color: var(--color-primary);
+  margin-bottom: 0.4rem;
+}
+
+.venue-block__address {
+  font-size: var(--text-sm);
+  line-height: 1.75;
+  color: var(--color-text-muted);
+}
+
+@media (min-width: 640px) {
+  .venues-grid--multi {
+    max-width: 720px;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.75rem;
+  }
+}
