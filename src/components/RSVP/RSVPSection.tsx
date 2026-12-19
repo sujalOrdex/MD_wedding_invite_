@@ -23,6 +23,13 @@ export function RSVPSection() {
     setCalendarFeedback(target);
   };
 
+  const cardClassName =
+    reception.cardLayout === 'framed'
+      ? 'reception-card reception-card--framed'
+      : 'reception-card';
+  const vineSrc = reception.floralVineSrc ?? assets.receptionFloralVine;
+  const timeLines = reception.time ? reception.time.split('\n').filter(Boolean) : [];
+
   return (
     <SectionScaffold
       id="reception"
@@ -37,9 +44,9 @@ export function RSVPSection() {
             : 'reception-card-shell reveal-block'
         }
       >
-        <article className="reception-card">
+        <article className={cardClassName}>
           <img
-            src={assets.receptionFloralVine}
+            src={vineSrc}
             alt=""
             aria-hidden="true"
             className="reception-card__vine"
@@ -51,6 +58,9 @@ export function RSVPSection() {
           <div className="reception-card__content">
             <p className="reception-card__intro">{reception.introPrefix}</p>
             <p className="reception-card__couple">{reception.coupleLine}</p>
+            {reception.coupleSubtitle ? (
+              <p className="reception-card__couple-sub">{reception.coupleSubtitle}</p>
+            ) : null}
             <p className="reception-card__intro">{reception.introSuffix}</p>
 
             <div className="reception-card__divider" aria-hidden="true" />
@@ -75,7 +85,31 @@ export function RSVPSection() {
             ) : (
               <p className="reception-card__date">{reception.date}</p>
             )}
-            <p className="reception-card__time">{reception.time}</p>
+            {timeLines.length > 0 ? (
+              <div className="reception-card__timings">
+                {timeLines.map((line) => (
+                  <p key={line} className="reception-card__time">
+                    {line}
+                  </p>
+                ))}
+              </div>
+            ) : null}
+
+            {reception.schedule && reception.schedule.length > 0 ? (
+              <div className="reception-card__schedule">
+                {reception.scheduleLabel ? (
+                  <p className="reception-card__schedule-label">{reception.scheduleLabel}</p>
+                ) : null}
+                <ul className="reception-card__schedule-list">
+                  {reception.schedule.map((item) => (
+                    <li key={item.name} className="reception-card__schedule-item">
+                      <span className="reception-card__schedule-name">{item.name}</span>
+                      <span className="reception-card__schedule-time">{item.time}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ) : null}
 
             <p className="reception-card__venue-label">{reception.venueLabel}</p>
             <p className="reception-card__venue">{reception.venue}</p>

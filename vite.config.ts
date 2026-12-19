@@ -17,7 +17,7 @@ function folderRoutesPlugin(): Plugin {
       const pathname = qIndex >= 0 ? rawUrl.slice(0, qIndex) : rawUrl;
       const search = qIndex >= 0 ? rawUrl.slice(qIndex) : '';
 
-      if (pathname === '/bride' || pathname === '/reception') {
+      if (pathname === '/bride' || pathname === '/reception' || pathname === '/bride-wedding') {
         res.statusCode = 302;
         res.setHeader('Location', `${pathname}/${search}`);
         res.end();
@@ -48,6 +48,7 @@ export default defineConfig({
         main: 'index.html',
         bride: 'bride/index.html',
         reception: 'reception/index.html',
+        brideWedding: 'bride-wedding/index.html',
       },
     },
   },

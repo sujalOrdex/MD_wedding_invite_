@@ -60,3 +60,18 @@
     font-size: var(--text-base);
   }
 }
+
+html:lang(en) .wedding-section__eyebrow {
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+html:lang(en) .wedding-section__title {
+  font-size: clamp(1.75rem, 5.2vw, 2.45rem);
+  font-weight: 600;
+  letter-spacing: 0.015em;
+  line-height: 1.2;
+}

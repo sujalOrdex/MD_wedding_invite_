@@ -50,3 +50,10 @@
   --z-hero-couple: 6;
   --z-petals: 10;
 }
+
+/* Reception-only luxury English wedding typography (2 consistent families) */
+html:lang(en) {
+  --font-serif: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-variant-numeric: lining-nums;
+}

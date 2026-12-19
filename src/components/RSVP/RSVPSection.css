@@ -3,13 +3,11 @@
   margin-top: clamp(1rem, 3.5vw, 1.65rem);
   margin-inline: calc(clamp(1.25rem, 5vw, 2rem) * -1);
   padding: clamp(1.25rem, 4vw, 2rem) clamp(1rem, 4vw, 2rem);
-  background: linear-gradient(
-    to bottom,
-    rgba(232, 220, 236, 0.24) 0%,
-    rgba(232, 220, 236, 0.58) 12%,
-    rgba(232, 220, 236, 0.62) 88%,
-    rgba(232, 220, 236, 0.34) 100%
-  );
+  background: linear-gradient(to bottom,
+      rgba(232, 220, 236, 0.24) 0%,
+      rgba(232, 220, 236, 0.58) 12%,
+      rgba(232, 220, 236, 0.62) 88%,
+      rgba(232, 220, 236, 0.34) 100%);
 }
 
 .reception-card {
@@ -68,12 +66,10 @@
 .reception-card__divider {
   width: min(140px, 68%);
   height: 1px;
-  background: linear-gradient(
-    to right,
-    transparent,
-    rgba(138, 86, 112, 0.52),
-    transparent
-  );
+  background: linear-gradient(to right,
+      transparent,
+      rgba(138, 86, 112, 0.52),
+      transparent);
   margin: 0.28rem 0;
 }
 
@@ -173,5 +169,211 @@
 
   .reception-card {
     width: min(100%, 480px);
+  }
+}
+
+html:lang(en) .reception-card__content {
+  width: 57%;
+  gap: 0.45rem;
+}
+
+html:lang(en) .reception-card__intro {
+  font-family: var(--font-sans);
+  font-size: 0.76rem;
+  font-style: normal;
+  line-height: 1.66;
+  max-width: 23ch;
+}
+
+html:lang(en) .reception-card__couple {
+  font-family: var(--font-serif);
+  font-size: clamp(1.36rem, 4.3vw, 1.75rem);
+  font-weight: 600;
+  font-style: italic;
+  line-height: 1.28;
+  letter-spacing: 0.01em;
+  margin: 0.14rem 0;
+}
+
+html:lang(en) .reception-card__date-btn {
+  font-family: var(--font-sans);
+  font-size: clamp(0.94rem, 2.9vw, 1.06rem);
+  font-weight: 600;
+  letter-spacing: 0.015em;
+  padding: 0.44rem 1.05rem;
+}
+
+html:lang(en) .reception-card__calendar-hint {
+  font-family: var(--font-sans);
+  font-size: 0.68rem;
+  letter-spacing: 0.01em;
+}
+
+html:lang(en) .reception-card__time {
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  font-variant-numeric: lining-nums;
+}
+
+html:lang(en) .reception-card__venue-label {
+  font-family: var(--font-sans);
+  font-size: 0.69rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+html:lang(en) .reception-card__venue {
+  font-family: var(--font-serif);
+  font-size: clamp(1.05rem, 3.3vw, 1.22rem);
+  font-weight: 600;
+  line-height: 1.32;
+  letter-spacing: 0.01em;
+}
+
+html:lang(en) .reception-card__address {
+  font-family: var(--font-sans);
+  font-size: 0.71rem;
+  line-height: 1.62;
+  max-width: 23ch;
+  font-variant-numeric: lining-nums;
+}
+
+html:lang(en) .reception-card__hosts {
+  font-family: var(--font-serif);
+  font-size: clamp(0.79rem, 3.3vw, 0.92rem);
+  font-weight: 600;
+  line-height: 1.55;
+  letter-spacing: 0.01em;
+}
+
+html:lang(en) .reception-card__hosts-label {
+  font-family: var(--font-sans);
+  font-size: 0.69rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin-bottom: 0.16rem;
+}
+
+.reception-card__couple-sub {
+  font-family: var(--font-sans);
+  font-size: 0.71rem;
+  color: var(--color-text-muted);
+  line-height: 1.48;
+  max-width: 21ch;
+  margin-bottom: 0.15rem;
+}
+
+.reception-card__schedule {
+  width: 100%;
+  margin: 0.25rem 0 0.1rem;
+  padding: 0.5rem 0.25rem;
+  border-top: 1px solid rgba(138, 86, 112, 0.22);
+  border-bottom: 1px solid rgba(138, 86, 112, 0.22);
+}
+
+.reception-card__schedule-label {
+  font-family: var(--font-sans);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: var(--color-secondary);
+  margin-bottom: 0.35rem;
+}
+
+.reception-card__schedule-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.28rem;
+}
+
+.reception-card__schedule-item {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 0.45rem;
+  font-size: 0.76rem;
+  line-height: 1.45;
+}
+
+.reception-card__schedule-name {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: 0.84rem;
+  color: var(--color-primary-deep);
+}
+
+.reception-card__schedule-time {
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--color-secondary);
+  font-variant-numeric: lining-nums;
+}
+
+.reception-card__timings {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.24rem;
+  margin-top: 0.15rem;
+}
+
+/* Framed corner-floral card layout (used by /bride-wedding/ so English text sits centered cleanly) */
+.reception-card--framed {
+  align-items: center;
+  padding: clamp(5.6rem, 22vw, 7.1rem) clamp(1rem, 4vw, 2.25rem);
+}
+
+.reception-card--framed .reception-card__vine {
+  object-fit: cover;
+  object-position: center;
+}
+
+html:lang(en) .reception-card--framed .reception-card__content {
+  width: 100%;
+  max-width: 34ch;
+  gap: 0.48rem;
+}
+
+html:lang(en) .reception-card--framed .reception-card__intro {
+  max-width: 29ch;
+  font-size: 0.82rem;
+  line-height: 1.64;
+}
+
+html:lang(en) .reception-card--framed .reception-card__couple {
+  font-size: clamp(1.55rem, 5vw, 1.98rem);
+}
+
+html:lang(en) .reception-card--framed .reception-card__couple-sub {
+  max-width: 30ch;
+  font-size: 0.77rem;
+}
+
+html:lang(en) .reception-card--framed .reception-card__time {
+  font-size: clamp(0.69rem, 2.95vw, 0.83rem);
+  font-weight: 600;
+  color: var(--color-primary-deep);
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+html:lang(en) .reception-card--framed .reception-card__address {
+  max-width: 28ch;
+  font-size: 0.76rem;
+}
+
+@media (min-width: 768px) {
+  .reception-card--framed {
+    width: min(100%, 500px);
+    padding: 7.4rem 2.5rem;
   }
 }

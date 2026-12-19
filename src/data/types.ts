@@ -1,4 +1,4 @@
-export type InviteVariant = 'groom' | 'bride' | 'reception';
+export type InviteVariant = 'groom' | 'bride' | 'reception' | 'bride-wedding';
 
 export type InviteSectionId =
   | 'hero'
@@ -55,14 +55,24 @@ export interface CalendarEventData {
   endUtc: string;
 }
 
+export interface CeremonyScheduleItem {
+  name: string;
+  time: string;
+}
+
 export interface ReceptionInfo {
   title: string;
-  eyebrow: string;
+  eyebrow: string | string[];
   introPrefix: string;
   coupleLine: string;
+  coupleSubtitle?: string;
   introSuffix: string;
   date: string;
   time: string;
+  scheduleLabel?: string;
+  schedule?: CeremonyScheduleItem[];
+  floralVineSrc?: string;
+  cardLayout?: 'side-vine' | 'framed';
   venueLabel: string;
   venue: string;
   address: string;
